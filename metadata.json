@@ -1,0 +1,5 @@
+{
+  "name": "Video Summarizer",
+  "description": "An application that uses the Gemini API to analyze a video and generate a concise summary of its key points in bullet format.",
+  "requestFramePermissions": []
+}
